@@ -42,6 +42,18 @@
 				"name": "@vscode/ts-plugin-customized",
 				"enableForWorkspaceTypeScriptVersions": true
 			}
+		],
+		"commands": [
+			{
+				"command": "tsCustomized.getVariableDeclarationsInRange",
+				"title": "Get Variable Declarations in Range",
+				"category": "TypeScript Customized"
+			},
+			{
+				"command": "tsCustomized.toggleDataFlowMode",
+				"title": "Toggle Data Flow Mode (Show Inputs/Outputs)",
+				"category": "TypeScript Customized"
+			}
 		]
 	},
 	"scripts": {
